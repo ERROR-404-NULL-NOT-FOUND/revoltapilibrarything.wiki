@@ -1,4 +1,1 @@
-Welcome to the revoltapilibrarything wiki!
-Table of contents:
-[Quickstart guide]()
-[Documentation]()
+Documentation: https://refined-github-html-preview.kidonng.workers.dev/ERROR-404-NULL-NOT-FOUND/revoltapilibrarything/raw/main/Documentation/index.html
